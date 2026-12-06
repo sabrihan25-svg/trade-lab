@@ -2,21 +2,23 @@
 
 > Gerçek para yoktur, hiçbir borsaya emir gitmez. Yatırım tavsiyesi değildir.
 
-Son güncelleme: 06.12.2026 13:51 UTC
+Son güncelleme: 06.12.2026 14:34 UTC
 
 | Gösterge | Değer |
 |---|---|
 | Başlangıç | 5000.00 $ |
-| Güncel varlık | 5355.38 $ |
-| Bugün | +0.00 $ |
-| Toplam | +355.38 $ (+7.11%) |
+| Güncel varlık | 5353.97 $ |
+| Bugün | -1.41 $ |
+| Toplam | +353.97 $ (+7.08%) |
 | Kapanan işlem | 9 |
 | Kazanma oranı | %78 |
-| Ödenen komisyon | 14.98 $ |
+| Ödenen komisyon | 15.86 $ |
 
 ## Açık pozisyonlar
 
-Yok.
+| Bot | Sembol | Yön | Giriş | Hedef | Stop |
+|---|---|---|---|---|---|
+| crypto_rules | BTCUSDT | SHORT | 46234.96 | 42127.21 | 48288.83 |
 
 ## Son işlemler
 
@@ -34,6 +36,7 @@ Yok.
 
 ## Son olaylar
 
+- 06.12 14:34 — crypto_rules: BTCUSDT SHORT açıldı @ 46234.96
 - 03.12 05:39 — crypto_rules: ETHUSDT kapandı (hedef) net +64.29
 - 03.12 05:39 — crypto_rules: BTCUSDT kapandı (hedef) net +52.79
 - 01.12 14:29 — crypto_rules: ETHUSDT SHORT açıldı @ 1695.82
@@ -41,4 +44,3 @@ Yok.
 - 30.11 16:10 — crypto_rules: BTCUSDT kapandı (hedef) net +48.66
 - 29.11 20:13 — crypto_rules: BTCUSDT SHORT açıldı @ 60412.60
 - 29.11 08:51 — crypto_rules: BTCUSDT kapandı (hedef) net +42.60
-- 27.11 15:44 — crypto_rules: ETHUSDT kapandı (hedef) net +54.45
