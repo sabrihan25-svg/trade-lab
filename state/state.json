@@ -1,7 +1,7 @@
 {
  "start_equity": 5000,
- "realized": 367.3082038657017,
- "fees_paid": 28.025190345755224,
+ "realized": 366.42023668729735,
+ "fees_paid": 28.91315752415961,
  "positions": [
   {
    "bot": "crypto_rules",
@@ -13,8 +13,21 @@
    "tp": 47384.58425548269,
    "sl": 49247.36440875866,
    "opened": 1797148732177,
-   "checked": 1797148732177,
+   "checked": 1797155200059,
    "fee_in": 0.8857520027182894
+  },
+  {
+   "bot": "crypto_rules",
+   "symbol": "ETHUSDT",
+   "side": -1,
+   "entry": 1487.233696,
+   "qty": 1.1941192306126827,
+   "notional": 1775.9343568087763,
+   "tp": 1449.5516477938045,
+   "sl": 1506.0747201030977,
+   "opened": 1797155200059,
+   "checked": 1797155200059,
+   "fee_in": 0.8879671784043882
   }
  ],
  "closed": [
@@ -213,10 +226,6 @@
  ],
  "events": [
   {
-   "t": 1795454940863,
-   "text": "crypto_rules: BTCUSDT SHORT açıldı @ 61705.93"
-  },
-  {
    "t": 1795491727165,
    "text": "crypto_rules: ETHUSDT kapandı (hedef) net +87.41"
   },
@@ -331,11 +340,15 @@
   {
    "t": 1797148732177,
    "text": "crypto_rules: BTCUSDT SHORT açıldı @ 48626.44"
+  },
+  {
+   "t": 1797155200059,
+   "text": "crypto_rules: ETHUSDT SHORT açıldı @ 1487.23"
   }
  ],
  "day": "2026-12-13",
  "day_start_equity": 5401.999135686933,
- "day_trades": 1,
+ "day_trades": 2,
  "halted_day": null,
- "last_run": 1797148732177
+ "last_run": 1797155200059
 }
