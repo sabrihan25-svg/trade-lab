@@ -2,14 +2,14 @@
 
 > Gerçek para yoktur, hiçbir borsaya emir gitmez. Yatırım tavsiyesi değildir.
 
-Son güncelleme: 17.12.2026 15:58 UTC
+Son güncelleme: 17.12.2026 16:41 UTC
 
 | Gösterge | Değer |
 |---|---|
 | Başlangıç | 5000.00 $ |
-| Güncel varlık | 5453.32 $ |
-| Bugün | -0.57 $ |
-| Toplam | +453.32 $ (+9.07%) |
+| Güncel varlık | 5444.33 $ |
+| Bugün | -9.56 $ |
+| Toplam | +444.33 $ (+8.89%) |
 | Kapanan işlem | 18 |
 | Kazanma oranı | %67 |
 | Ödenen komisyon | 31.54 $ |
