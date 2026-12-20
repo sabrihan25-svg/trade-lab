@@ -2,7 +2,7 @@
 
 > Gerçek para yoktur, hiçbir borsaya emir gitmez. Yatırım tavsiyesi değildir.
 
-Son güncelleme: 20.12.2026 14:05 UTC
+Son güncelleme: 20.12.2026 14:51 UTC
 
 | Gösterge | Değer |
 |---|---|
